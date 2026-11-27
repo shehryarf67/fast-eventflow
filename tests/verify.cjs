@@ -1,6 +1,6 @@
 const {chromium}=require('playwright');
 const assert=require('node:assert/strict'),fs=require('node:fs'),path=require('node:path'),{pathToFileURL}=require('node:url'),crypto=require('node:crypto');
-const root=path.resolve(__dirname,'..'),out=path.join(root,'deliverables/D4/evidence');fs.mkdirSync(out,{recursive:true});
+const root=path.resolve(__dirname,'..'),out=path.join(root,'work/d4-regression');fs.mkdirSync(out,{recursive:true});
 const axePath=process.env.AXE_PATH||require.resolve('axe-core/axe.min.js');
 const results=[],audits=[],errors=[];
 let browser,page;

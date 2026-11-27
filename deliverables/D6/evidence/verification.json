@@ -1,0 +1,138 @@
+{
+  "browser": "158.0.4370.33",
+  "sha256": "a43c3c8dc0aae3d3a5aeedbcbc2704b9ac45d4417891f7de971d9c89b718d615",
+  "states": [
+    {
+      "name": "Dashboard",
+      "wcag": [],
+      "region": [],
+      "incomplete": [],
+      "width": 320,
+      "smallTargets": [],
+      "focusChecks": 12
+    },
+    {
+      "name": "Overdue detail",
+      "wcag": [],
+      "region": [],
+      "incomplete": [],
+      "width": 320,
+      "smallTargets": [],
+      "focusChecks": 9
+    },
+    {
+      "name": "Refused detail",
+      "wcag": [],
+      "region": [],
+      "incomplete": [],
+      "width": 320,
+      "smallTargets": [],
+      "focusChecks": 9
+    },
+    {
+      "name": "Changes-needed detail",
+      "wcag": [],
+      "region": [],
+      "incomplete": [],
+      "width": 320,
+      "smallTargets": [],
+      "focusChecks": 10
+    },
+    {
+      "name": "Edit form",
+      "wcag": [],
+      "region": [],
+      "incomplete": [
+        {
+          "rule": "color-contrast",
+          "targets": [
+            [
+              "#note"
+            ]
+          ]
+        }
+      ],
+      "width": 320,
+      "smallTargets": [],
+      "focusChecks": 14
+    },
+    {
+      "name": "Edit with errors",
+      "wcag": [],
+      "region": [],
+      "incomplete": [
+        {
+          "rule": "color-contrast",
+          "targets": [
+            [
+              "#note"
+            ]
+          ]
+        }
+      ],
+      "width": 320,
+      "smallTargets": [],
+      "focusChecks": 15
+    },
+    {
+      "name": "Confirmation",
+      "wcag": [],
+      "region": [],
+      "incomplete": [],
+      "width": 320,
+      "smallTargets": [],
+      "focusChecks": 8
+    },
+    {
+      "name": "New Request",
+      "wcag": [],
+      "region": [],
+      "incomplete": [
+        {
+          "rule": "color-contrast",
+          "targets": [
+            [
+              "#description"
+            ],
+            [
+              "#note"
+            ]
+          ]
+        }
+      ],
+      "width": 320,
+      "smallTargets": [],
+      "focusChecks": 16
+    },
+    {
+      "name": "Help",
+      "wcag": [],
+      "region": [],
+      "incomplete": [],
+      "width": 320,
+      "smallTargets": [],
+      "focusChecks": 7
+    }
+  ],
+  "badgeContrast": {
+    "Overdue · 2 days": 7.295073767049872,
+    "On time": 6.64258968552851,
+    "Refused": 6.676406979577222,
+    "Changes needed": 16.363614081708793
+  },
+  "lineContrast": {
+    "paper": 3.6793964759657007,
+    "page": 3.4026120418836547
+  },
+  "distinctTitles": 8,
+  "titles": [
+    "FAST EventFlow · My Requests",
+    "FAST EventFlow · Annual TechFest",
+    "FAST EventFlow · Inter-campus Showcase",
+    "FAST EventFlow · Design Workshop",
+    "FAST EventFlow · Edit & resubmit",
+    "FAST EventFlow · Request resubmitted",
+    "FAST EventFlow · New Request",
+    "FAST EventFlow · Help"
+  ]
+}
